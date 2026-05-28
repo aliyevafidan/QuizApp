@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "title": "Informatics",
+    "questions": [
+      {
+        "text": "Database nedir?",
+        "correctIndex": 0,
+        "option0": "sj",
+        "option1": "dj",
+        "option2": "fk",
+        "option3": "kg"
+      },
+      {
+        "text": "friend function nedir?",
+        "correctIndex": 1,
+        "option0": "kd",
+        "option1": "sf",
+        "option2": "rg",
+        "option3": "dg"
+      }
+    ]
+  }
+]
